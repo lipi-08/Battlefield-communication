@@ -464,15 +464,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 **Contact**
-
-**Project Lead**: [Your Name]  
-**Email**: [your.email@example.com]  
-**GitHub**: [https://github.com/your-username/sigint-7](https://github.com/your-username/sigint-7)  
-**LinkedIn**: [Your LinkedIn Profile]
-
----
-
 <div align="center">
   <p><strong>Built with ❤️ for tactical communications and RF intelligence</strong></p>
   <p><em>"Knowledge is power, especially when it comes to signals"</em></p>
